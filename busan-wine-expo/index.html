@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>부산 주류&amp;와인박람회 2026</title>
+    <meta name="description" content="부산국제주류&amp;와인박람회 2026 부스 정리 (개인용)" />
+    <meta name="theme-color" content="#8E2449" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="주류박람회" />
+    <meta name="format-detection" content="telephone=no" />
+  </head>
+  <body>
+    <header class="top">
+      <h1 id="title">꼭 들를 TOP 15</h1>
+    </header>
+    <main>
+      <section id="tab-top" class="tab"></section>
+      <section id="tab-all" class="tab" hidden></section>
+      <section id="tab-map" class="tab" hidden></section>
+      <section id="tab-me" class="tab" hidden></section>
+    </main>
+    <nav class="tabbar" aria-label="화면">
+      <button data-tab="top" aria-current="page">추천</button>
+      <button data-tab="all">전체</button>
+      <button data-tab="map">지도</button>
+      <button data-tab="me">내 기록</button>
+    </nav>
+    <div id="sheet-backdrop" hidden></div>
+    <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

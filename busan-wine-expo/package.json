@@ -1,0 +1,29 @@
+{
+  "name": "busan-wine-expo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "data": "node scripts/convert.mjs",
+    "map": "node scripts/render-map.mjs",
+    "icons": "node scripts/icons.mjs",
+    "test": "node src/logic.test.ts",
+    "dev": "vite --port 5177",
+    "build": "node scripts/convert.mjs && node src/logic.test.ts && tsc && vite build",
+    "preview": "vite preview --port 4177",
+    "e2e": "node tests/e2e.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@types/node": "^26.6.11",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "xlsx": "^0.18.5"
+  },
+  "private": true
+}
